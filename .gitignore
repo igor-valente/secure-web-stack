@@ -1,0 +1,8 @@
+# TLS material: generated locally by scripts/gen-cert.sh, never committed
+nginx/certs/*
+!nginx/certs/.gitkeep
+
+# Safety net: private keys and certificates anywhere in the repo
+*.key
+*.pem
+*.crt
