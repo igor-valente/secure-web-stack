@@ -1,0 +1,23 @@
+services:
+  apache:
+    image: httpd:2.4.71-alpine
+    volumes:
+      - ./apache/htdocs:/usr/local/apache2/htdocs:ro
+    networks:
+      - backend
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:1.30.8-alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+    networks:
+      - backend
+    depends_on:
+      - apache
+    restart: unless-stopped
+
+networks:
+  backend:
