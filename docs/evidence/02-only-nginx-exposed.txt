@@ -1,0 +1,5 @@
+$ docker compose ps
+NAME                        IMAGE                 COMMAND                  SERVICE   CREATED        STATUS        PORTS
+secure-web-stack-apache-1   httpd:2.4.71-alpine   "httpd-foreground"       apache    15 hours ago   Up 15 hours   80/tcp
+secure-web-stack-nginx-1    nginx:1.30.8-alpine   "/docker-entrypoint.…"   nginx     14 hours ago   Up 14 hours   0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp
+

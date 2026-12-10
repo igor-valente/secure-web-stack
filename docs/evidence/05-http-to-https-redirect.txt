@@ -1,0 +1,10 @@
+$ curl -sSI http://localhost
+HTTP/1.1 301 Moved Permanently
+Server: nginx/1.30.8
+Date: Thu, 10 Dec 2026 10:00:09 GMT
+Content-Type: text/html
+Content-Length: 169
+Connection: keep-alive
+Location: https://localhost/
+
+
