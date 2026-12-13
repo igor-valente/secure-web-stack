@@ -6,3 +6,6 @@ nginx/certs/*
 *.key
 *.pem
 *.crt
+
+# Runtime logs (contain client IPs)
+logs/

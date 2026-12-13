@@ -15,6 +15,7 @@ services:
     volumes:
       - ./nginx/conf.d:/etc/nginx/conf.d:ro
       - ./nginx/certs:/etc/nginx/certs:ro
+      - ./logs/nginx:/var/log/nginx-shared
     networks:
       - backend
     depends_on:
