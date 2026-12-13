@@ -1,0 +1,30 @@
+$ docker compose exec -T fail2ban fail2ban-regex /var/log/nginx-shared/error.log nginx-limit-req
+
+Running tests
+=============
+
+Use             jail : nginx-limit-req
+Use      datepattern : {^LN-BEG} : Default Detectors
+Use         log file : /var/log/nginx-shared/error.log
+Use         encoding : UTF-8
+
+
+Results
+=======
+
+Failregex: 120 total
+|-  #) [# of hits] regular expression
+|   1) [120] ^\s*\[[a-z]+\] \d+#\d+: \*\d+\s+(?:limiting|delaying) (?:request|connection)s?(?:, excess: [\d\.]+,?)? by zone "(?:[^"]+)", client: <ADDR>,
+`-
+
+Ignoreregex: 0 total
+
+Date template hits:
+|- [# of hits] date format
+|  [120] {^LN-BEG}ExYear(?P<_sep>[-/.])Month(?P=_sep)Day(?:T|  ?)24hour:Minute:Second(?:[.,]Microseconds)?(?:\s*Zone offset)?
+`-
+
+Lines: 120 lines, 0 ignored, 120 matched, 0 missed
+[processed in 0.00 sec]
+
+

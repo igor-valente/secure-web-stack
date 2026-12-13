@@ -21,6 +21,20 @@ services:
     depends_on:
       - apache
     restart: unless-stopped
+  
+  fail2ban:
+    image: crazymax/fail2ban:1.1.1
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - ./fail2ban:/data
+      - ./logs/nginx:/var/log/nginx-shared:ro
+    environment:
+      - TZ=UTC
+      - F2B_LOG_TARGET=STDOUT
+    restart: unless-stopped    
 
 networks:
   backend:

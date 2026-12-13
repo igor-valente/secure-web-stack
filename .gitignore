@@ -9,3 +9,5 @@ nginx/certs/*
 
 # Runtime logs (contain client IPs)
 logs/
+
+fail2ban/db/

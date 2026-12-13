@@ -1,0 +1,10 @@
+[nginx-limit-req]
+enabled   = true
+filter    = nginx-limit-req
+logpath   = /var/log/nginx-shared/error.log
+backend   = polling
+chain     = DOCKER-USER
+banaction = iptables-allports
+maxretry  = 10
+findtime  = 60
+bantime   = 600
