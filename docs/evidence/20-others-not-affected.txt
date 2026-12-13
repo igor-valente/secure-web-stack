@@ -1,0 +1,34 @@
+$ curl -sSkI https://localhost
+HTTP/2 200 
+server: nginx
+date: Sun, 13 Dec 2026 18:35:38 GMT
+content-type: text/html
+content-length: 173
+last-modified: Wed, 09 Dec 2026 17:22:00 GMT
+etag: "ad-66236b256ee4a"
+accept-ranges: bytes
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-security-policy: default-src 'self'; frame-ancestors 'none'
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+
+
+$ curl -sSkI https://localhost
+HTTP/2 200 
+server: nginx
+date: Sun, 13 Dec 2026 18:42:15 GMT
+content-type: text/html
+content-length: 173
+last-modified: Wed, 09 Dec 2026 17:22:00 GMT
+etag: "ad-66236b256ee4a"
+accept-ranges: bytes
+strict-transport-security: max-age=31536000
+x-content-type-options: nosniff
+x-frame-options: DENY
+content-security-policy: default-src 'self'; frame-ancestors 'none'
+referrer-policy: strict-origin-when-cross-origin
+permissions-policy: camera=(), microphone=(), geolocation=()
+
+

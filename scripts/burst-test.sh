@@ -7,5 +7,5 @@ N="${1:-50}"
 URL="${2:-https://localhost}"
 
 for i in $(seq 1 "$N"); do
-  curl -sk --max-time 5 -o /dev/null -w "%{http_code}\n" "$URL"
+  curl -sk --max-time 5 -o /dev/null -w "%{http_code}\n" "$URL" || true
 done | sort | uniq -c

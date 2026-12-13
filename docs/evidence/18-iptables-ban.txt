@@ -1,0 +1,11 @@
+$ sudo iptables -L DOCKER-USER -n
+Chain DOCKER-USER (1 references)
+target     prot opt source               destination         
+f2b-nginx-limit-req  6    --  0.0.0.0/0            0.0.0.0/0           
+
+$ sudo iptables -L f2b-nginx-limit-req -n
+Chain f2b-nginx-limit-req (1 references)
+target     prot opt source               destination         
+REJECT     0    --  192.168.56.10        0.0.0.0/0            reject-with icmp-port-unreachable
+RETURN     0    --  0.0.0.0/0            0.0.0.0/0           
+

@@ -1,0 +1,10 @@
+$ ./burst-test.sh 50 https://192.168.56.1
+     28 200
+     22 429
+
+$ ./burst-test.sh 10 https://192.168.56.1
+     10 000
+
+$ curl -sSk --max-time 5 https://192.168.56.1
+curl: (7) Failed to connect to 192.168.56.1 port 443 after 0 ms: Could not connect to server
+
